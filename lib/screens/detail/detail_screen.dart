@@ -1,13 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:obras_de_arte/data/models/artwork.dart';
 
 class ArtworkDetailScreen extends StatefulWidget {
   final Artwork artwork;
   const ArtworkDetailScreen({super.key, required this.artwork});
   @override
   State<ArtworkDetailScreen> createState() => _ArtworkDetailScreenState();
-}
-
-class Artwork {
 }
 
 class _ArtworkDetailScreenState extends State<ArtworkDetailScreen> {
